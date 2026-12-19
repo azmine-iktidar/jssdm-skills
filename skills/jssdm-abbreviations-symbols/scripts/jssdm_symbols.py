@@ -1,4 +1,4 @@
-"""Draw the five manoeuvre diagrams using JSSDM 2022 Section 17 army symbols only.
+"""Draw the six manoeuvre diagrams using JSSDM 2022 Section 17 army symbols only.
 
 Colours per para 1704: blue = own, red = enemy, green = obstacles/demolitions,
 black = grid/superscription and explanatory notes. Writes svg/<name>.svg.

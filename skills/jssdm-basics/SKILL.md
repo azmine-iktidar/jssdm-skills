@@ -26,7 +26,7 @@ Source: *Joint Services Staff Duties Manual 2022* (Armed Forces Division), Secti
 
 ### Companion skill: `jssdm-abbreviations-symbols`
 
-Section 2 refers to Sections 16 and 17 for its details. That content lives in the `jssdm-abbreviations-symbols` skill (`~/.claude/skills/jssdm-abbreviations-symbols/`). **Invoke it (Skill tool) or read its files whenever** the work needs:
+Section 2 refers to Sections 16 and 17 for its details. That content lives in the `jssdm-abbreviations-symbols` skill (`../jssdm-abbreviations-symbols/`, shipped alongside this skill; install both). **Invoke it (Skill tool) or read its files whenever** the work needs:
 
 | Need | Read in `jssdm-abbreviations-symbols` |
 |---|---|

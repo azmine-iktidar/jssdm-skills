@@ -41,7 +41,7 @@ Words with no authorised abbreviation stay in full (e.g. troops, bridge, route, 
 ## Drawing rules that are easy to get wrong
 
 - Front line curves: convex side towards the opposing force (17F 3a).
-- Defence must show which way it faces, oriented on the actual threat axis in that scenario (never page-up or north-up; rotate for a flank or rear threat; all elements of one force face the same threat). For every def loc (goose egg, 1709a), put the size indicator on the line at the side facing its opposing force and rotate the symbol to suit: an own coy faces the en (all-round where the threat surrounds it, the rear coy facing the rear threat); an en FB/perimeter coy faces the obj it covers, i.e. towards own tps; a coy on a riv line faces the riv. Never leave every tick pointing page-up (user correction). In `tm.py` use `coy_area(..., face=(x, y))` / `away=(x, y)`. Then, where it helps, add the Section 17 signs that carry direction:
+- Defence must show which way it faces, oriented on the actual threat axis in that scenario (never page-up or north-up; rotate for a flank or rear threat; all elements of one force face the same threat). For every def loc (goose egg, 1709a), put the size indicator on the line at the side facing its opposing force and rotate the symbol to suit: an own coy faces the en (all-round where the threat surrounds it, the rear coy facing the rear threat); an en FB/perimeter coy faces the obj it covers, i.e. towards own tps; a coy on a riv line faces the riv. Never leave every tick pointing page-up (common mistake). Then, where it helps, add the Section 17 signs that carry direction:
   - front line drawn in front of the position, curved lines with the convex side towards the opposing force (17F 3a(2), page 17F-2/3);
   - firing position bracket attached to the unit or equipment symbol, "oriented in the direction of firing" (17F 6b, page 17F-5);
   - arc of fire from the sides of the firing position, fixed line as an arrow in front of the weapon (17F 10a, page 17F-6).
@@ -51,5 +51,3 @@ Words with no authorised abbreviation stay in full (e.g. troops, bridge, route, 
 - HQ location point is the foot of the staff (1719a).
 - Labels must sit beside the symbol they describe, never on an arrow or road; give text a background halo where roads pass under it.
 - Non-standard signs need a legend (1703).
-
-Related project with these used end to end (study PDF + narrated motion-graphics lesson): `~/Desktop/Projects/test/manoeuvre-terms/`.
