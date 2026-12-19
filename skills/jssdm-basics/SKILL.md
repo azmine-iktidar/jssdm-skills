@@ -15,7 +15,7 @@ Source: *Joint Services Staff Duties Manual 2022* (Armed Forces Division), Secti
 |---|---|
 | this file (sections 1-6 below) | **Section 2** rules: apply to everything. |
 | `reference/section3-correspondence.md` | **Section 3**: the 7 types of correspondence, when to use each, their formats, note sheet rules, email, styles of address for Army/Navy/Air Force. **Read before writing any letter, memo, LM or note sheet.** |
-| `reference/section5-brief-presentation.md` | **Section 5** briefs (information/decision/personality/visit, oral vs written, flags and side flags, frameworks) + **Annex 5C PowerPoint rules** + **Section 8** graphs. **Read before any brief, briefing, presentation or slide deck.** |
+| `reference/section5-brief-presentation.md` | **Section 5** briefs (information/decision/personality/visit, oral vs written, flags and side flags, frameworks) + **Annex 5C PowerPoint rules** + **user deck layout rules** (master slide and logos, margins, title bar, progress bar, slide number, links and Back buttons) + **Section 8** graphs. **Read before any brief, briefing, presentation or slide deck.** |
 | `reference/tables.md` | Annex 2C time zones, 2D D-Day/H-Hour letters, 2E units of measurement, 2F seniority lists. |
 | `reference/section2-raw.txt`, `section3-raw.txt`, `section5-raw.txt`, `section8-raw.txt` | Verbatim text; check when a summarised rule is ambiguous. Bangla glyphs are legacy-font garbage; ignore them. |
 | `pages/2A-*.png`, `2B1-1.png` | Standard layout and indent example as printed. |
@@ -277,6 +277,7 @@ Initial Capital: proper nouns/adjectives (`Bangladeshi`); important words in gro
 
 - Margins: left **3 cm** (15 spaces), right ≥ 1 cm; briefs, minutes and file summaries get a 3 cm right margin with a ruled line. Transpose margins on reverse sides.
 - Para number + full stop, then a tab/3 spaces; heading + full stop + 3 spaces + text. All lines of a paragraph flush to the left margin. Sub-paragraphs block-indented 5 spaces per level (points 1, 6, 11, 16...).
+- **Block paragraphs, no hanging indent (2B paras 5-6).** Every para and sub-para is a block: its second and later lines return to the **left edge of its own number/letter**, not to where the text after the number begins. Main para: wrapped lines go back to the left margin (under the `1.`). Sub-para `a.`: wrapped lines go back to point 6 (under the `a`). `(1)` to point 11, and so on. Only the first line has number + tab + text. In Word: left indent = the number's position, first-line indent 0, a tab stop after the number; never a negative (hanging) first-line indent.
 - Left margin: identifying reference, subject heading (unless centred), `References:`, text, `Annexes:`, `Enclosures:`, `Distribution:` and their items.
 - Right-hand elements (precedence, copy number, address, telephone, date, signature block) share **one common tab stop**.
 - Centred headings centred on the typed area, not the page.
@@ -284,6 +285,19 @@ Initial Capital: proper nouns/adjectives (`Bangladeshi`); important words in gro
 - Vertical: single spacing within a paragraph; **double between paragraphs, subdivisions, headings and stand-alone superscription/subscription elements**; single within a block (e.g. one address). Precedence double-spaced below classification. Leave 4 lines between reference and text when a salutation is used, and ≥ 4 lines before the signature block.
 - Day of month / DTG left blank for manuscript insertion by the signatory.
 - No catchwords. Annex/appendix blocks underlined in the right margin.
+
+### Writing in Bangla (user rules, 16 Dec 26)
+When the document is in Bangla, apply every Section 2 rule above, with these script changes:
+- **Dari (।) replaces every full stop the rules require**: after para numbers (`১।` not `১.`), sub-para letters (`ক।`), paragraph and sub-paragraph headings (`__ভূমিকা__।`), and at the end of each sentence and sub-paragraph. Keep `.` only inside decimals (`১.৫ কিমি`) and dotted fill-in lines.
+- **Bisarga (ঃ) replaces the colon** wherever the rules call for one: after a label or heading that introduces text or a list (`বিতরণঃ`, `সমন্বয়কারীঃ`, `ধাপ-১ঃ`), before lists. Keep `:` only in ratios and scales (`৪:১`, `১:৫০,০০০`).
+- Underline covers the heading words only, never the dari or colon after them (para 0226-0229 underline applies to the heading text).
+- Numerals in Bangla digits (০-৯), including page numbers; bracketed sub-sub-paras `(১)`, `(২)`.
+- No English (Latin) letters anywhere when the user asks for an all-Bangla document: abbreviations, code words and nicknames are written in Bangla script.
+- References heading in Bangla is **বরাতঃ** (not রেফারেন্সঃ). Layout as in the operation-order examples: `বরাতঃ` flush at the left margin, each reference (ক। খ।) on its own line, also flush left with no indent, then the time-zone line (`সমগ্র আদেশে ব্যবহৃত সময় অঞ্চলঃ ফক্সট্রট।`) on its own line, flush left, before para 1.
+- Page numbers in Bangla read serial-total এর page, e.g. `১-৫ এর ৩` (serial 1, 5 pages, page 3); annexes `৪ক-৩ এর ১`.
+- Copy-number block (`কপি নং … এর …`, total pages): one left-aligned block placed at the right, all lines starting at the same x, no box around it.
+- Font: Unicode **Kalpurush** (not legacy SutonnyMJ/ANSI fonts).
+- Exercise classification marking in Bangla (para 0206, "Exercise" prefix): **অনুশীলন গোপনীয়**, top and bottom centre of every page, not underlined. Add the English grade only if the user asks.
 
 ## Review checklist
 
@@ -294,7 +308,9 @@ Before returning any service writing, confirm:
 - [ ] Identifying reference opposite the date
 - [ ] Subject heading underlined capitals, no full stop, correct position
 - [ ] Headings stand alone; paragraph-heading consistency; no single sub-paragraph; no `i`/`o` letters
-- [ ] Colons before lists, full stops ending sub-paragraphs
+- [ ] Block paragraphs: wrapped lines of every para/sub-para run back under its own number/letter (no hanging indent, 2B para 5)
+- [ ] No heading left alone at the foot of a page (keep it with its first line of text)
+- [ ] Colons before lists, full stops ending sub-paragraphs (in Bangla: dari `।` everywhere, including para numbers `১।`; bisarga `ঃ` for every colon except ratios)
 - [ ] Abbreviations per 0241c/d for this document type, consistent throughout, no full stops, each one checked in `jssdm-abbreviations-symbols` abbreviations or explained at first use
 - [ ] Numbers, dates (`01 Aug 22`), times (`1100F`), DTGs, no midnight/am/pm
 - [ ] Locations: grid ref with 2-letter block, `River X`, `Road A-B`, areas clockwise from north, inclusive/exclusive boundaries
@@ -306,4 +322,5 @@ Before returning any service writing, confirm:
 - [ ] **Letters (Section 3)**: right type chosen (commanded/directed/routine/formal/DO/memo/LM/note sheet); first vs third person; salutation/ending per Annex 3A (none on routine/LM; no commas); no abbreviations in commanded/formal/DO except decorations, qualifications, arms/services; LM never leaves the originating HQ; condolence letters unnumbered, no headings
 - [ ] **Briefs (Section 5)**: correct framework (information vs decision); `Comment(s)` heading for opinion; 3 cm right margin; flags lettered A, B, C and side flags numbered 1, 2, 3 noted in the margin and listed at the end; classification at least that of the highest attached paper; decision sought after conclusion (oral) or before it (written)
 - [ ] **Presentations (Annex 5C)**: no verbatim paragraphs; font 24-44, black/white/yellow on white or navy blue; slide number bottom right; no needless animation; classification on every slide if any slide is SECRET+; visuals over text; script at ~100-120 words per minute fits the time slot
+- [ ] **Presentation layout (user rules, `section5-brief-presentation.md` "Presentation layout")**: master-slide logos, never redrawn, left logo on the left margin and right logo on the right margin; one 0.53 in margin grid for content, progress bar and logos; 32 pt titles centred with a short yellow bar under them (no font underline); 24 pt body; bottom-edge progress bar at 18 pt with the current part highlighted; slide number in a 0.42 in circle at 20 pt, on the bar line at bottom right; no number or bar on the title slide or the slides after Thank You; ◂ Back button on every linked slide; borders between adjacent boxes; no animation; render and check every changed slide
 - [ ] **Graphs (Section 8)**: titled, axes labelled with units, undistorted scale, source bottom left, legend if needed, ≤ 5 diagrams
